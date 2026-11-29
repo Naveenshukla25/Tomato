@@ -9,7 +9,7 @@ import orderRouter from "./routes/orderRouter.js";
 
 // app  config
 const app = express();
-const PORT = 4000;
+const PORT =https://tomato-server-055e.onrender.com; 
 
 //middleware
 app.use(express.json());
